@@ -1,0 +1,19 @@
+<svg width="360" height="140" viewBox="0 0 360 140" xmlns="http://www.w3.org/2000/svg">
+  <rect width="360" height="140" fill="#F6F1EB"/>
+
+  <!-- Ícono vela -->
+  <g transform="translate(165,20)">
+    <path d="M15 0 C25 20 5 30 15 50 C25 30 5 20 15 0Z" fill="#C9A24D"/>
+    <rect x="12" y="50" width="6" height="35" fill="#2B2B2B"/>
+  </g>
+
+  <!-- Texto -->
+  <text x="180" y="115"
+        text-anchor="middle"
+        font-family="Playfair Display, serif"
+        font-size="28"
+        fill="#2B2B2B"
+        letter-spacing="1">
+    Vela Esencial
+  </text>
+</svg>

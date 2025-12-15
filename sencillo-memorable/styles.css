@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #F6F1EB;
+    color: #2B2B2B;
+    text-align: center;
+}
+
+/* HERO */
+.hero {
+    padding: 70px 20px;
+}
+
+.logo {
+    max-width: 260px;
+}
+
+.slogan {
+    margin-top: 10px;
+    color: #666;
+}
+
+/* PRODUCTOS */
+.products {
+    padding: 50px 20px;
+}
+
+.products h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.3em;
+    margin-bottom: 40px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* TARJETA */
+.card {
+    background: #fff;
+    border-radius: 18px;
+    /* Cambio: Reducimos el padding para que el precio no quede tan lejos del borde */
+    padding: 10px; 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* NUEVOS ESTILOS PARA EL PRECIO */
+.price {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2em; 
+    font-weight: 600;
+    color: #C9A24D; /* Color dorado */
+    margin-top: 10px; 
+    margin-bottom: 5px; 
+}
+
+
+/* BOTÓN */
+.btn {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 14px 36px;
+    border-radius: 50px;
+    background: #C9A24D;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #B38C3D;
+}
+
+.whatsapp {
+    background: #25D366;
+}
+
+.whatsapp:hover {
+    background: #1EBE5D;
+}
+
+/* FOOTER */
+footer {
+    background: #2B2B2B;
+    color: #fff;
+    padding: 20px;
+    margin-top: 60px;
+}
